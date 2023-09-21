@@ -10,7 +10,7 @@ while the rest of the wiki page is generated from the release process.
 To use this module in your Terraform, use the below source value.
 ```hcl
 module "app_configuration" {
-  source = "git::https://github.com/krukowskid/terraform-modules-monorepo.git?ref=app_configuration/v1.0.0"
+  source = "git::https://github.com/krukowskid/terraform-modules-monorepo.git?ref=app_configuration/v1.0.1"
   # also any inputs for the module (see below)
 }
 ```
@@ -42,7 +42,7 @@ module "app_configuration" {
 
 | Name | Type |
 |------|------|
-| [azurecaf_name.app_configuration](https://registry.terraform.io/providers/aztfmod/azurecaf/latest/docs/resources/name) | resource |
+| [azurecaf_name.this](https://registry.terraform.io/providers/aztfmod/azurecaf/latest/docs/resources/name) | resource |
 | [azurerm_app_configuration.this](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/app_configuration) | resource |
 | [azurerm_app_configuration_key.this](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/app_configuration_key) | resource |
 | [azurerm_role_assignment.app_configuration_data_owners](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/role_assignment) | resource |
@@ -85,9 +85,14 @@ module "app_configuration" {
 
 # Changelog
 <!-- CHANGELOG MARKER -->
+## v1.0.1 (2023-09-21)
+* PR [#8](https://github.com/krukowskid/terraform-modules-monorepo/pull/8) - refactor: 💄 change reference name of azurecaf_name resource
+```
+changed reference name of azurecaf_name resource
+```
+
 ## v1.0.0 (2023-09-21)
 * PR [#7](https://github.com/krukowskid/terraform-modules-monorepo/pull/7) - feat: ✨ first release of app config and MI modules
 ```
 added first working version of module
 ```
-
